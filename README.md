@@ -34,6 +34,7 @@ foundation on which many agents can be built and operated.
 
 | Project | What it does | Focus | Links |
 | --- | --- | --- | --- |
+| [bead](https://bead.run/) | Cloud Linux microVMs for AI agents with an E2B-compatible API | Agent sandbox · MicroVMs · Snapshots · Pause/resume | [Website](https://bead.run/) · [Docs](https://docs.bead.run/) |
 | [Brazosd](https://brazosd.com/en/) | Specialist agents and governed cloud workflows | Specialist agents · Multi-agent · Approvals · Security | [Website](https://brazosd.com/en/) |
 | [Ephemeral Sandbox](https://agent-infra-foundation.org/projects/ephemeral-sandbox/) | Open-source agent sandbox infrastructure for parallel coding agents | Agent sandbox · Coding agents · Copy-on-write · Atomic publication | [Website](https://ephemeral-sandbox.com/) · [Source](https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox) · [Evidence](https://ephemeral-sandbox.com/benchmarks/parallel-coding-agents) |
 | [NervaFS](https://nervafs.xyz/) | A governed filesystem workspace for agent runtimes | Filesystem · A2P · Identity · Memory | [Website](https://nervafs.xyz/) |
