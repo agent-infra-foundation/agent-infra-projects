@@ -34,6 +34,7 @@ foundation on which many agents can be built and operated.
 
 | Project | What it does | Focus | Links |
 | --- | --- | --- | --- |
+| [Agent Swarm](https://agent-swarm.dev) | Open-source, self-hosted runtime for a team of AI agents: a lead agent routes work to workers in isolated containers, with shared memory, durable workflows and human approvals | Agent orchestration · Worker sandboxes · Shared memory · Durable workflows · Approvals | [Website](https://agent-swarm.dev) · [Source](https://github.com/desplega-ai/agent-swarm) |
 | [Brazosd](https://brazosd.com/en/) | Specialist agents and governed cloud workflows | Specialist agents · Multi-agent · Approvals · Security | [Website](https://brazosd.com/en/) |
 | [Ephemeral Sandbox](https://agent-infra-foundation.org/projects/ephemeral-sandbox/) | Open-source agent sandbox infrastructure for parallel coding agents | Agent sandbox · Coding agents · Copy-on-write · Atomic publication | [Website](https://ephemeral-sandbox.com/) · [Source](https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox) · [Evidence](https://ephemeral-sandbox.com/benchmarks/parallel-coding-agents) |
 | [NervaFS](https://nervafs.xyz/) | A governed filesystem workspace for agent runtimes | Filesystem · A2P · Identity · Memory | [Website](https://nervafs.xyz/) |
